@@ -1,0 +1,6 @@
+{
+  "name": "MYG — Premium Digital Appliances",
+  "description": "Discover smarter technology and experience better living with MYG. Shop curated smartphones, laptops, OLED TVs, home appliances, and luxury electronics with delivery across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
